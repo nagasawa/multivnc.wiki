@@ -50,7 +50,7 @@ apt-get install software-properties-common
 ```
 
 ```
-sudo add-apt-repository ppa:canonical-chromium-builds/stage
+echo deb http://ppa.launchpad.net/canonical-chromium-builds/stage/ubuntu bionic main | sudo tee /etc/apt/sources.list.d/chromium.list
 sudo apt update
 sudo apt install chromium-browser/bionic
 ```
