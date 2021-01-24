@@ -30,7 +30,7 @@ pkg update -y && pkg install curl proot tar -y && curl https://raw.githubusercon
 # 4. install turbovnc
 
 ```
-wget https://github.com/nagasawa/apt/raw/master/pool/main/t/turbovnc/turbovnc_2.2.5-20200507_amd64.deb
+wget https://github.com/nagasawa/apt/blob/master/pool/main/t/turbovnc/turbovnc_2.2.6-20201215_arm64.deb
 sudo dpkg --install *.deb
 ```
 
