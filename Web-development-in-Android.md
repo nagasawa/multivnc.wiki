@@ -30,3 +30,8 @@ apt install turbovnc
 ```
 
 # 5. install chromium-browser
+```
+sudo add-apt-repository ppa:canonical-chromium-builds/stage
+sudo apt update
+sudo apt install chromium-browser/bionic
+```
