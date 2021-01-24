@@ -69,6 +69,12 @@ chromium-browser --no-sandbox &
 
 # 6. install joplin
 ```
+sudo apt install -y npm
+sudo npm install -g n
+n stable
+sudo apt purge -y npm
+```
+```
 sudo ln -s /usr/bin/python3 /usr/bin/python
 sudo apt-get install -y libsecret-1-dev libvips libvips-dev
 git clone git@github.com:laurent22/joplin.git
