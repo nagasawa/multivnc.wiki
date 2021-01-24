@@ -28,6 +28,14 @@ pkg update -y && pkg install curl proot tar -y && curl https://raw.githubusercon
 ```
 
 # 4. install turbovnc
+
+```
+wget https://github.com/nagasawa/apt/raw/master/pool/main/t/turbovnc/turbovnc_2.2.5-20200507_amd64.deb
+sudo dpkg --install *.deb
+```
+
+The following description is a method to add and install the apt repository, but it could not be installed, so please ignore it.
+
 ```
 apt install gnupg
 ```
