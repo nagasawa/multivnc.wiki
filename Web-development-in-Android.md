@@ -8,10 +8,12 @@ Build a desktop environment that runs at high speed on Android.
 1. install joplin
 
 # 1. install multivnc
+multivnc is the only high-speed vnc client that supports turbovnc's high-speed jpeg compression on Android.
 
 # 2. install termux
 
 # 3. install ubuntu
+install ubuntu20.04.
 ```
 pkg update -y && pkg install curl proot tar -y && curl https://raw.githubusercontent.com/AndronixApp/AndronixOrigin/master/Installer/Ubuntu20/ubuntu20.sh | bash
 ```
