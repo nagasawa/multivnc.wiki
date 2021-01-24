@@ -6,6 +6,7 @@ Build a desktop environment that runs at high speed on Android.
 1. install turbovnc
 1. install chromium-browser
 1. install joplin
+1. install thunderbird
 
 # 1. install multivnc
 multivnc is the only high-speed vnc client that supports turbovnc's high-speed jpeg compression on Android.
@@ -52,6 +53,14 @@ sudo apt install -y chromium-browser/bionic chromium-browser-l10n/bionic
 ```
 
 # 6. install joplin
+
+# 7. thunderbird
+```
+echo "deb http://ppa.launchpad.net/mozillateam/thunderbird-next/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/thunderbird.list
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9BDB3D89CE49EC21
+sudo apt update
+sudo apt install -y thunderbird thunderbird-locale-ja
+```
 
 # 日本語対応
 ```
