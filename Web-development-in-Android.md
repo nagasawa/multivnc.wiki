@@ -15,6 +15,7 @@ In the original multivnc, compression works even on the local host, so I made a 
 https://github.com/nagasawa/multivnc/releases/download/AndroidMultiVNC-1.9.7-localhost-raw-SIMD/multivnc-1.9.7-localhost-raw-SIMD.apk
 
 # 2. install termux
+install from play store.
 
 # 3. install ubuntu
 install ubuntu20.04.
@@ -39,3 +40,5 @@ sudo add-apt-repository ppa:canonical-chromium-builds/stage
 sudo apt update
 sudo apt install chromium-browser/bionic
 ```
+
+# 6. install joplin
