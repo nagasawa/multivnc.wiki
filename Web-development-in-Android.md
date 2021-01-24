@@ -46,10 +46,6 @@ multivnc connect to localhost:5900
 
 # 5. install chromium-browser
 ```
-apt-get install software-properties-common
-```
-
-```
 echo deb http://ppa.launchpad.net/canonical-chromium-builds/stage/ubuntu bionic main | sudo tee /etc/apt/sources.list.d/chromium.list
 sudo apt update
 sudo apt install chromium-browser/bionic
