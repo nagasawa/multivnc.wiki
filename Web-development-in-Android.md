@@ -52,3 +52,8 @@ sudo apt install -y chromium-browser/bionic chromium-browser-l10n/bionic
 ```
 
 # 6. install joplin
+
+# 日本語対応
+```
+apt -y install language-pack-ja-base language-pack-ja fcitx fcitx-mozc
+```
