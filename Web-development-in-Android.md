@@ -34,9 +34,11 @@ apt update
 apt install turbovnc
 ```
 
+launch
 ```
 /opt/TurboVNC/bin/vncserver -securitytypes vnc -xstartup ~/.xinitrc -geometry 1920x1080 :0
 ```
+multivnc connect to localhost:5900
 
 # 5. install chromium-browser
 ```
