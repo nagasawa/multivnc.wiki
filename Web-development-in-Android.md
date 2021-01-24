@@ -55,7 +55,7 @@ sudo apt install -y chromium-browser/bionic chromium-browser-l10n/bionic
 # 6. install joplin
 
 # 7. thunderbird
-installcgmail supported version.
+install gmail supported version.
 ```
 echo "deb http://ppa.launchpad.net/mozillateam/thunderbird-next/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/thunderbird.list
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9BDB3D89CE49EC21
