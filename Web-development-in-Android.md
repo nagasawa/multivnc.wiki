@@ -77,6 +77,6 @@ sudo apt -y install language-pack-ja-base language-pack-ja fcitx fcitx-mozc
 日本語対応フォントを追加
 ```
 cd /usr/share/fonts/truetype/
-git clone git@github.com:nagasawa/cica-3.0.git
+git clone sudo git@github.com:nagasawa/cica-3.0.git
 sudo fc-cache
 ```
