@@ -72,5 +72,10 @@ sudo apt install -y thunderbird thunderbird-locale-ja
 
 # 日本語対応
 ```
-apt -y install language-pack-ja-base language-pack-ja fcitx fcitx-mozc
+sudo apt -y install language-pack-ja-base language-pack-ja fcitx fcitx-mozc
+```
+日本語対応フォントを追加
+```
+cd /usr/share/fonts/truetype/
+sudo fc-cache
 ```
