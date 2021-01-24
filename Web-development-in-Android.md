@@ -46,10 +46,17 @@ launch
 multivnc connect to localhost:5900
 
 # 5. install chromium-browser
+install not snap version.
+
 ```
 echo deb http://ppa.launchpad.net/canonical-chromium-builds/stage/ubuntu bionic main | sudo tee /etc/apt/sources.list.d/chromium.list
 sudo apt update
 sudo apt install -y chromium-browser/bionic chromium-browser-l10n/bionic
+```
+
+launch
+```
+chromium-browser --no-sandbox &
 ```
 
 # 6. install joplin
