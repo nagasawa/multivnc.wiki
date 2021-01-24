@@ -80,3 +80,7 @@ cd /usr/share/fonts/truetype/
 git clone sudo git@github.com:nagasawa/cica-3.0.git
 sudo fc-cache
 ```
+termuxのフォントは標準フォントだと日本語が横延びしてるので変更する。
+```
+cp ~/ubuntu20-fs/usr/share/fonts/truetype/ ~/.termux/font.ttf
+```
