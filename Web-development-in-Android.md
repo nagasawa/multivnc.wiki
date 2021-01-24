@@ -34,6 +34,10 @@ apt update
 apt install turbovnc
 ```
 
+```
+/opt/TurboVNC/bin/vncserver -securitytypes vnc -xstartup ~/.xinitrc -geometry 1920x1080 :0
+```
+
 # 5. install chromium-browser
 ```
 sudo add-apt-repository ppa:canonical-chromium-builds/stage
