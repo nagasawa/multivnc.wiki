@@ -67,8 +67,8 @@ launch
 chromium-browser --no-sandbox &
 ```
 or
-defalut
-```.env:.env
+defalut .env
+```.env
 CHROMIUM_USER_FLAGS=--no-sandbox
 ```
 
