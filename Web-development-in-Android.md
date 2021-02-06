@@ -67,6 +67,11 @@ launch
 chromium-browser --no-sandbox &
 ```
 
+defalut
+```.env
+CHROMIUM_USER_FLAGS=--no-sandbox
+```
+
 # 6. install joplin
 ```
 sudo apt install -y npm
