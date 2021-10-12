@@ -9,7 +9,7 @@ Build a desktop environment that runs at high speed on Android.
 1. install thunderbird
 
 # 1. install multivnc
-multivnc is the only high-speed vnc client that supports turbovnc's high-speed jpeg compression on Android.
+multivnc is No.1 speed vnc viewer on Android. Native and TurboJPEG support.
 
 In the original multivnc, compression works even on the local host, so I made a version that disables compression only on the local host.
 
